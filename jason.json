@@ -1,0 +1,182 @@
+[
+    {
+      "id": "evt-0002",
+      "title": "Concierto Sinfónico de Verano",
+      "category": "musica",
+      "artists": ["Orquesta Filarmónica Nacional"],
+      "city": "Bogotá",
+      "venue": "Teatro Mayor",
+      "datetime": "2025-12-05T19:30:00",
+      "priceFrom": 120,
+      "currency": "COP",
+      "stock": 850,
+      "soldOut": false,
+      "popularity": 87,
+      "images": ["assets/cover1.jpg"],
+      "policies": {
+        "age": "Todas las edades",
+        "refund": "Reembolso hasta 48h antes"
+      },
+      "description": "Concierto sinfónico con repertorio clásico."
+    },
+    {
+      "id": "evt-0003",
+      "title": "Festival Urbano 2025",
+      "category": "festival",
+      "artists": ["Rapero X", "DJ Latina", "Banda Flow"],
+      "city": "Lima",
+      "venue": "Estadio Nacional",
+      "datetime": "2025-11-20T18:00:00",
+      "priceFrom": 150,
+      "currency": "PEN",
+      "stock": 30000,
+      "soldOut": false,
+      "popularity": 95,
+      "images": ["assets/cover2.jpg"],
+      "policies": {
+        "age": "18+",
+        "refund": "No reembolsable"
+      },
+      "description": "Festival de música urbana con artistas internacionales."
+    },
+    {
+      "id": "evt-0004",
+      "title": "Stand-Up Comedy Night",
+      "category": "standup",
+      "artists": ["Comediante A", "Comediante B"],
+      "city": "Buenos Aires",
+      "venue": "Teatro Vorterix",
+      "datetime": "2025-10-18T21:00:00",
+      "priceFrom": 45,
+      "currency": "ARS",
+      "stock": 400,
+      "soldOut": false,
+      "popularity": 78,
+      "images": ["assets/cover3.jpg"],
+      "policies": {
+        "age": "16+",
+        "refund": "No reembolsable"
+      },
+      "description": "Noche de comedia en vivo."
+    },
+    {
+      "id": "evt-0005",
+      "title": "Obra de Teatro",
+      "category": "teatro",
+      "artists": ["Compañía Nacional"],
+      "city": "CDMX",
+      "venue": "Teatro de la Ciudad",
+      "datetime": "2025-09-15T20:00:00",
+      "priceFrom": 60,
+      "currency": "MXN",
+      "stock": 600,
+      "soldOut": false,
+      "popularity": 82,
+      "images": ["assets/cover4.jpg"],
+      "policies": {
+        "age": "12+",
+        "refund": "48h antes"
+      },
+      "description": "Obra clásica adaptada."
+    },
+    {
+      "id": "evt-0006",
+      "title": "Rock al Parque",
+      "category": "musica",
+      "artists": ["Bandas varias"],
+      "city": "Bogotá",
+      "venue": "Parque Simón Bolívar",
+      "datetime": "2025-11-10T14:00:00",
+      "priceFrom": 0,
+      "currency": "COP",
+      "stock": 50000,
+      "soldOut": false,
+      "popularity": 98,
+      "images": ["assets/cover5.jpg"],
+      "policies": {
+        "age": "Todas las edades",
+        "refund": "Gratis"
+      },
+      "description": "Festival gratuito de rock."
+    },
+    {
+      "id": "evt-0007",
+      "title": "Ballet Clásico",
+      "category": "teatro",
+      "artists": ["Compañía de Ballet"],
+      "city": "Santiago",
+      "venue": "Teatro Municipal",
+      "datetime": "2025-12-12T19:00:00",
+      "priceFrom": 200,
+      "currency": "CLP",
+      "stock": 1200,
+      "soldOut": false,
+      "popularity": 90,
+      "images": ["assets/cover6.jpg"],
+      "policies": {
+        "age": "10+",
+        "refund": "7 días antes"
+      },
+      "description": "Ballet clásico internacional."
+    },
+    {
+      "id": "evt-0008",
+      "title": "Tech Conference",
+      "category": "otros",
+      "artists": ["Speakers globales"],
+      "city": "Quito",
+      "venue": "Centro Convenciones",
+      "datetime": "2025-08-20T09:00:00",
+      "priceFrom": 100,
+      "currency": "USD",
+      "stock": 2500,
+      "soldOut": false,
+      "popularity": 85,
+      "images": ["assets/cover7.jpg"],
+      "policies": {
+        "age": "Todas las edades",
+        "refund": "Parcial"
+      },
+      "description": "Conferencia de tecnología."
+    },
+    {
+      "id": "evt-0009",
+      "title": "Festival Jazz",
+      "category": "musica",
+      "artists": ["Jazz Band"],
+      "city": "Cartagena",
+      "venue": "Plaza Principal",
+      "datetime": "2025-07-15T20:00:00",
+      "priceFrom": 75,
+      "currency": "COP",
+      "stock": 2000,
+      "soldOut": false,
+      "popularity": 70,
+      "images": ["assets/cover8.jpg"],
+      "policies": {
+        "age": "Todas las edades",
+        "refund": "No reembolsable"
+      },
+      "description": "Jazz frente al mar."
+    },
+    {
+      "id": "evt-0010",
+      "title": "Cine al Aire Libre",
+      "category": "otros",
+      "artists": ["CineClub"],
+      "city": "Medellín",
+      "venue": "Parque de los Deseos",
+      "datetime": "2025-09-22T19:00:00",
+      "priceFrom": 0,
+      "currency": "COP",
+      "stock": 1500,
+      "soldOut": false,
+      "popularity": 65,
+      "images": ["assets/cover9.jpg"],
+      "policies": {
+        "age": "Todas las edades",
+        "refund": "Gratis"
+      },
+      "description": "Cine al aire libre."
+    }
+  ]
